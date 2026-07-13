@@ -1,0 +1,17 @@
+# Modelo treinado (não versionar)
+models/*.pkl
+
+# Splits e cache
+results/test_split.csv
+results/train_split.csv
+.cache/
+
+# Ambiente
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+.env
